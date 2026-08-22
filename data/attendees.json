@@ -2,7 +2,7 @@
   {
     "id": "A001",
     "name": "Alice",
-    "status": "NOT_CHECKED_IN",
+    "status": "PRINTING",
     "printJobId": null
   },
   {
