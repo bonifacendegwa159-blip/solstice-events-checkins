@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A001",
+    "name": "Alice",
+    "status": "NOT_CHECKED_IN",
+    "printJobId": null
+  },
+  {
+    "id": "A002",
+    "name": "Brian",
+    "status": "NOT_CHECKED_IN",
+    "printJobId": null
+  },
+  {
+    "id": "A003",
+    "name": "Carol",
+    "status": "NOT_CHECKED_IN",
+    "printJobId": null
+  }
+]
